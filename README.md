@@ -1,6 +1,36 @@
 # Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+# Disease Risk Prediction React App
+
+This project is a simple healthcare machine learning demo for predicting disease risk (e.g., diabetes or heart disease) using a React frontend. It demonstrates model interpretability (SHAP, LIME) and ethical ML considerations.
+
+## Features
+- Upload and visualize sample healthcare datasets (e.g., diabetes, heart disease)
+- Predict disease risk using a pre-trained model (Python backend required)
+- Visualize model interpretability with SHAP and LIME
+- Discuss ethical ML considerations
+
+## Getting Started
+
+1. Install dependencies:
+	```sh
+	npm install
+	```
+2. Start the React app:
+	```sh
+	npm start
+	```
+3. (Optional) Set up the Python backend for ML predictions and interpretability (instructions in `/backend` folder if provided)
+
+## Ethical ML Considerations
+- Data privacy and security
+- Bias and fairness in predictions
+- Transparency and explainability
+
+---
+
+This project is for educational/demo purposes only. Not for clinical use.
 
 ## Available Scripts
 
